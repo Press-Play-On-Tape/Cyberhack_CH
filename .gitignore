@@ -1,0 +1,15 @@
+### Windows ###
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+### macOS ###
+.DS_Store
+._*
+
+### CHGame ###
+build/
+scripts/host_test/work/
+scripts/host_test/shots/
+__pycache__/

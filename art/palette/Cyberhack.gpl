@@ -1,0 +1,20 @@
+GIMP Palette
+Name: Cyberhack
+Columns: 4
+#
+  0   0   0	00 black
+204 221 221	01 pale
+ 17  17  34	02 night
+ 34  34  51	03 shadow
+ 85 170 119	04 moss
+119 136 153	05 steel
+187  34  34	06 blood
+ 68  34  51	07 dusk
+221 170  68	08 amber
+153  85  51	09 rust
+ 51  85 136	10 slate
+ 17  51  68	11 deep
+187 136 119	12 skin
+102 170 187	13 ice
+136  68  85	14 rose
+255   0 255	15 clear

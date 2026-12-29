@@ -1,0 +1,16 @@
+{
+  "id": "cyberhack",
+  "title": "CYBERHACK",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Breach the corporation's servers against the clock, sneak through the city past its guards, and buy better cyberdecks with what you steal. Get caught too often and it's over.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-PAD", "action": "Move; walk the street"},
+    {"control": "UP / DOWN", "action": "In the street: hide in an open door / crouch by a terminal"},
+    {"control": "A", "action": "Choose; in the street: hack a lamp or a door"},
+    {"control": "B", "action": "Back; in a hack: look for a clue's numbers"},
+    {"control": "START", "action": "Skip the splash (hold 3 s: back to the game menu)"}
+  ]
+}
